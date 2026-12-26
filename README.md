@@ -10,20 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/johnaporo01/TraceZero/releases/latest/download/TraceZero.exe"><img src="https://img.shields.io/badge/Download-TraceZero.exe-7c5cff?style=for-the-badge&logo=windows11&logoColor=white" alt="Download TraceZero.exe"></a>
+  <a href="https://tracezero-ten.vercel.app/download/TraceZero.exe"><img src="https://img.shields.io/badge/Download-TraceZero.exe-7c5cff?style=for-the-badge&logo=windows11&logoColor=white" alt="Download TraceZero.exe"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/johnaporo01/TraceZero/releases/latest"><img src="https://img.shields.io/github/v/release/johnaporo01/TraceZero?label=version&color=00c2ff" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-2b3240" alt="Windows 10 and 11, 64-bit">
   <img src="https://img.shields.io/badge/price-free%20forever-22d3a0" alt="Free forever">
-  <a href="https://github.com/johnaporo01/TraceZero/releases"><img src="https://img.shields.io/github/downloads/johnaporo01/TraceZero/total?color=7c5cff&label=downloads" alt="Downloads"></a>
 </p>
 
 <p align="center">
   <a href="https://tracezero-ten.vercel.app">Website</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/johnaporo01/TraceZero/releases/latest">Release notes</a>
   &nbsp;·&nbsp;
   Developed by <b>John Paul Aporo</b>
 </p>
@@ -34,13 +30,13 @@ Most uninstallers leave folders, registry keys, services and scheduled tasks beh
 
 ## Download
 
-1. Download [TraceZero.exe](https://github.com/johnaporo01/TraceZero/releases/latest/download/TraceZero.exe) from the latest release.
+1. Download [TraceZero.exe](https://tracezero-ten.vercel.app/download/TraceZero.exe).
 2. Run it. It is a single portable file: no installer, no account, no ads.
 3. If Windows shows "Windows protected your PC", click More info, then Run anyway. The notice appears because the app does not have a paid code-signing certificate yet.
 
 Requirements: Windows 10 or 11, 64-bit. The app asks for administrator rights so it can reach every trace.
 
-To check the file, compare its SHA-256 with the value in the release notes:
+To check the file, compare its SHA-256 with the value on the [website](https://tracezero-ten.vercel.app):
 
 ```powershell
 Get-FileHash .\TraceZero.exe -Algorithm SHA256
